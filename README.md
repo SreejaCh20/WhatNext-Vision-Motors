@@ -59,7 +59,6 @@ The system improves operational efficiency by automating order processing, monit
 | Custom Objects | Data management |
 | Salesforce Flow Builder | Process automation |
 | Salesforce Object Manager | Object and field configuration |
-| Git & GitHub | Version control |
 
 ##  Salesforce Custom Objects
 
